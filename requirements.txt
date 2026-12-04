@@ -1,0 +1,10 @@
+numpy==1.23.5
+scipy==1.15.1
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+wfdb==4.1.2
+tqdm==4.70.0
+joblib==1.4.2
+snntorch==1.0.0
+torch==2.4.0

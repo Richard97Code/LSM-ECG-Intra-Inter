@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and the MIT-BIH Arrhythmia Database."
+title: "LSM-ECG: Intra-patient versus inter-patient evaluation"
+type: software
+authors:
+  - family-names: "Perez-Lopez"
+    given-names: "Ricardo"
+  - family-names: "Ibarra-Manzano"
+    given-names: "Oscar G."
+  - family-names: "Batres Mendoza"
+    given-names: "Patricia"
+  - family-names: "Rostro-Gonzalez"
+    given-names: "Horacio"
+  - family-names: "Espinal"
+    given-names: "Andres"
+preferred-citation:
+  type: unpublished
+  title: "Impact of Intra-Patient versus Inter-Patient Evaluation Protocols on ECG Arrhythmia Classification Using Liquid State Machines"
+  authors:
+    - family-names: "Perez-Lopez"
+      given-names: "Ricardo"
+    - family-names: "Ibarra-Manzano"
+      given-names: "Oscar G."
+    - family-names: "Batres Mendoza"
+      given-names: "Patricia"
+    - family-names: "Rostro-Gonzalez"
+      given-names: "Horacio"
+    - family-names: "Espinal"
+      given-names: "Andres"

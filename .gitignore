@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+/data/
+/ExpIntraInter/
+/rerun_analysis/
+/rerun_figures/
+/prediction_comparison.csv
+/environment.txt
+/verification_analysis/
+/verification_figures/
+/E2_analysis/

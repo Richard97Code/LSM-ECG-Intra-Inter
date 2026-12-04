@@ -1,0 +1,11 @@
+quantity,value
+E1_F1_SVEB_change_0_to_5pct,0.5758759215600896
+E1_accuracy_change_0_to_5pct,0.02384315635655132
+E1_F1_N_change_0_to_5pct,0.012596850847955032
+DS2_top3_SVEB_share_pct,89.60261295590637
+DS2_records_no_SVEB,6.0
+DS2_records_1_to_3_SVEB,5.0
+E0_intra_SVEB_predicted_reference_ratio,0.9629640287769784
+E0_intra_SVEB_errors_predicted_normal_pct,85.13941698352345
+E0_inter_SVEB_predicted_reference_ratio,0.37354382144801307
+E0_inter_SVEB_errors_predicted_normal_pct,98.07983242173863

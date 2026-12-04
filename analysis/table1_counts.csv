@@ -1,0 +1,5 @@
+protocol,partition,N,SVEB,VEB,total
+intra,train,45022,1390,3503,49915
+intra,test,45022,1390,3503,49915
+inter,DS1,45828,943,3787,50558
+inter,DS2,44216,1837,3219,49272
